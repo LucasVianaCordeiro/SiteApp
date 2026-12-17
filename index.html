@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangáKazami</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 id="titulo">MangáKazami</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="#favoritos">Favoritos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <p id="desc">
+        Entre em um universo de aventuras, emoções e histórias inesquecíveis com o MangáKazami!
+    </p>
+
+    <h2 class="titulo-secao">Mangás em destaque</h2>
+
+    <div id="mangas">
+        <div class="manga">
+            <img src="Naruto.jpg" alt="Capa de Naruto Clássico">
+            <h3>Naruto Clássico</h3>
+            <p>A jornada de um jovem ninja que sonha em se tornar Hokage.</p>
+            <button class="btn-fav" data-nome="Naruto Clássico">Favoritar</button>
+        </div>
+
+        <div class="manga">
+            <img src="bleach.jpg" alt="Capa de Bleach">
+            <h3>Bleach</h3>
+            <p>Ichigo ganha poderes de Shinigami e protege os vivos dos espíritos.</p>
+            <button class="btn-fav" data-nome="Bleach">Favoritar</button>
+        </div>
+
+        <div class="manga">
+            <img src="one_piece.jpg" alt="Capa de One Piece">
+            <h3>One Piece</h3>
+            <p>Luffy e seu bando navegam os mares atrás do tesouro supremo.</p>
+            <button class="btn-fav" data-nome="One Piece">Favoritar</button>
+        </div>
+    </div>
+
+    <div class="bloco">
+        <h2>Gêneros populares</h2>
+        <ul>
+            <li>Shounen</li>
+            <li>Aventura</li>
+            <li>Ação</li>
+            <li>Fantasia</li>
+        </ul>
+    </div>
+
+    <div class="bloco" id="favoritos">
+        <h2>Meus favoritos</h2>
+        <p id="vazio">Você ainda não favoritou nenhum mangá. Use o botão "Favoritar" nos cards acima.</p>
+        <ul id="lista-favoritos"></ul>
+    </div>
+
+    <div class="bloco" id="contato">
+        <h2>Recomende um mangá</h2>
+        <form id="form-recomendacao">
+            <label for="nome-manga">Nome do mangá:</label>
+            <input type="text" id="nome-manga" placeholder="Ex.: Fullmetal Alchemist">
+
+            <label for="motivo">Por que recomendar?</label>
+            <textarea id="motivo" rows="4" placeholder="Escreva aqui o motivo da sua indicação"></textarea>
+
+            <button type="submit" id="btn-enviar">Enviar recomendação</button>
+        </form>
+        <p id="mensagem"></p>
+    </div>
+
+    <footer>
+        <p>MangáKazami</p>
+    </footer>
+</body>
+</html>
